@@ -4,17 +4,14 @@ _hidden: yes
 ---
 role:core
 ---
-name: Will Shackleton
+name: Wren Shackleton
 ---
-pronoun: he
+pronoun: she
 ---
-twitter_handle: wshackleton
----
-gpg: https://keybase.io/shackleton/pgp_keys.asc
+gpg: /static/keys/wshackleton.txt
 ---
 image: /static/images/people/wshackleton.png
 ---
 description:
 
-Software Engineer at Facebook and maintainer of
-[facebookcorewwwi.onion](https://www.facebookcorewwwi.onion).
+Relay operator and former maintainer of [Facebook over Tor](https://www.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion/).
