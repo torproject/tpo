@@ -12,20 +12,18 @@ Acknowledgments: https://gitlab.torproject.org/tpo/core/team/-/wikis/NetworkTeam
 # For tor (the network daemon) see
 Policy: https://gitlab.torproject.org/tpo/core/team/-/wikis/NetworkTeam/SecurityPolicy
 # Expires is required, formatted according to [ISO.8601-1] and [ISO.8601-2]
-Expires: 2026-12-15T18:00:00z
+Expires: 2027-08-15T18:00:00z
 -----BEGIN PGP SIGNATURE-----
 
-iQITBAEBCgB9FiEEg1tOBPb3QhEExHUaPvnvmWYE3kEFAmftMEdfFIAAAAAALgAo
-aXNzdWVyLWZwckBub3RhdGlvbnMub3BlbnBncC5maWZ0aGhvcnNlbWFuLm5ldDgz
-NUI0RTA0RjZGNzQyMTEwNEM0NzUxQTNFRjlFRjk5NjYwNERFNDEACgkQPvnvmWYE
-3kFv0wv+N5rg2zohSVrfsAsUgL2iN3Qp1/qzZ2zqXw8p+r0CSd6b1R1610IgIK0k
-TODW6xTgklRDbxCYY35fn8m56bGvtZ8RAiMiSc6y2IqKaO34TBZrxGQ0VvXxsW9R
-cZ8/tkBZDNUoblWuTXzkJj9fuPsOCD1pETNdZ2ivRAyeLvinnXIBEU+tQXkVHyrZ
-E8He7BJ7f5EqRfTSqXcPWUv5NTBj7hdnlYHu2qOk7q4h7kjjmicvzMhdj/gYlbvZ
-ztTWZdwZxa4hZKeJWDsLpcx40KnYVAcE7XeNrnkl85Q4tjD35MtEA+XT76CdFjKE
-5kP3xrOCLbHp3gMU7s6VhpHJA0DJqsgA9IyeZKFZTdT/VYkq3Reyoj2GJNs9Xbp6
-GBKB+ChsUgUrCrcnhviRxHSnxWjpajxqtRGrKb6Y7+Lm2ElpP2wZmz4fkAKVra3v
-dLCXP+KKhjizfk8EBfj9TO7QEhjV0/vm3ST8eOb4OJPtyy30Fn9+3342oMGLc50i
-S6siz/x4
-=tMhK
+iQHMBAEBCgA2FiEEg1tOBPb3QhEExHUaPvnvmWYE3kEFAmsZa5wYHHNlY3VyaXR5
+QHRvcnByb2plY3Qub3JnAAoJED7575lmBN5B79IMAIxObLwP/wKDmU3sN5RbQVRC
+lwCvZ+4C7LzsYBZoJVUCnsDCtvpSIVerTGYt5ZB9hMqau5NY2tkF7ZS2JdRnY0AY
+MgVMaeVq2jJNRjcFpqIN9pNpEy/lRXAQQSHCvsV0thuQzsU3TnU3X805DmTc8JVS
+Fexo+z57y8NsIoG5s3cw9plqwDsSbSUF+uhI1xAtl7GKKzfHnlStTAzpezNLMvnS
+UBoyULaNVzALCEgmJoxwVtGHcoYwHk++FuZz20K0zw0ORTvHvDYZgEztD7+uzL0A
+FxCmGgVtwAyjmzHe1D8t74p5bCL3PWKEE+g1iLp05U9jYpJHRZFSyeN7xV16ITzM
+dEXEPTkkA8TrLFivMGAWxXTVz0nSyigBrssv3Xs9gOq8v5H0fP5+rMFenrhqbBdm
+7kfSLzCCpFVuhuZJr/FRtw6IC1VydYIvvhmYjQ1qyaA/vMprUTetergHsNN2lGOs
+lIGdKUuMmww80XJ4VUlfpMCVQro+8vD/rpfzkAmFEQ==
+=YVlU
 -----END PGP SIGNATURE-----
