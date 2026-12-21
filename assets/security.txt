@@ -6,24 +6,82 @@ Canonical: https://torproject.org/.well-known/security.txt
 # Our security address
 Contact: mailto:security@torproject.org
 # Our OpenPGP key
-Encryption: openpgp4fpr:835B4E04F6F7421104C4751A3EF9EF996604DE41
-# Our security acknowledgements
-Acknowledgments: https://gitlab.torproject.org/tpo/core/team/-/wikis/NetworkTeam/TROVE
-# For tor (the network daemon) see
-Policy: https://gitlab.torproject.org/tpo/core/team/-/wikis/NetworkTeam/SecurityPolicy
+Encryption: https://keys.openpgp.org/vks/v1/by-fingerprint/835B4E04F6F7421104C4751A3EF9EF996604DE41
 # Expires is required, formatted according to [ISO.8601-1] and [ISO.8601-2]
-Expires: 2027-08-15T18:00:00z
+Expires: 2028-01-15T18:00:00Z
+
+# ==============================================================================
+# SECURITY REPORTING POLICY
+# ==============================================================================
+#
+# Because bugs in anonymity and foundational security software carry real-world
+# safety risks, velocity is not our top priority. Instead, correctness, verification,
+# and human accountability are. Reports that fail any of the below will be 
+# closed without human review.
+#
+# 1. RUNNABLE PoC REQUIRED BY DEFAULT
+#    Every report must include a minimal, reproducible Proof of Concept (a
+#    crashing test case, a fuzzing input, or a Chutney/Shadow repro). Reports
+#    without one are automatically closed as "Needs Reproduction".
+#
+# 2. EXPLICIT THREAT-BOUNDARY STATEMENT
+#    Explicitly state which Tor threat boundary is crossed (e.g., remote
+#    unauthenticated relay crash, consensus manipulation, deanonymization) and
+#    under what DEFAULT configuration. State the impact radius (real users/
+#    relays vs. hypothetical). Generic LLM/static output (e.g., "potential
+#    buffer overflow in function X") is automatically rejected.
+#
+# 3. CONCISE HAND-WRITTEN SUMMARY
+#    Open with a concise summary at the top, written by a human, explaining what 
+#    breaks, why it matters, and exact reproduction steps.
+#
+# 4. HUMAN-IN-THE-LOOP & AI DISCLOSURE POLICY
+#    At Tor, humans are responsible for all submitted work. Contributors and
+#    reporters must understand, self-review, and be able to explain their
+#    submissions. We do not accept unreviewed or unverified AI/LLM-generated
+#    reports, reviewers may reject work that does not meet Tor's standards for 
+#    correctness, security, maintainability, or provenance. When AI tools 
+#    materially assist a report or patch, you must disclose that assistance.
+#
+# 5. C-TOR FREEZE & SECURITY TRIAGE TIERS
+#    C-tor is FROZEN for all non-security work as we transition to Arti.
+#    For C-tor code, classify your report into one of these tiers:
+#    - Tier 1: RCE, deanonymization vectors, Directory
+#      Authority/consensus attacks, or low-cost network-wide DoS affecting
+#      default configurations.
+#    - Tier 2: Edge-case crashes, local-only bugs, or issues requiring 
+#      non-default configs (addressed via compiler flags, sandboxing,
+#      or feature deprecation rather than bespoke patches).
+#    - Tier 3: Defense-in-depth findings, theoretical bugs, and 
+#      low-severity memory issues (these will be closed with an explicit 
+#      Won't Fix / Deferred to Arti label).
+#
+# 6. ROOT-CAUSE DEDUPLICATION
+#    Multiple reports must not share the same root cause. Bounties and credit
+#    will not be awarded for multiple reports that reuse the same root cause
+#    in different ways (even for distinct outcomes). File ONE report per root
+#    cause and enumerate all consequences inside it.
+#
+# 7. RATE LIMITS, COMPONENT ROUTING & BANS
+#    - Rate limit: No more than 3 reports per rolling 7-day period. Bulk dumps
+#      will be closed without review.
+#    - Do NOT report C-tor issues to the HackerOne Tor Browser component; doing
+#      so will result in a ban.
+#    - Repeated false positives, unverified AI-generated submissions, or
+#      failure to follow these processes will result in a cooldown or ban.
 -----BEGIN PGP SIGNATURE-----
 
-iQHMBAEBCgA2FiEEg1tOBPb3QhEExHUaPvnvmWYE3kEFAmsZa5wYHHNlY3VyaXR5
-QHRvcnByb2plY3Qub3JnAAoJED7575lmBN5B79IMAIxObLwP/wKDmU3sN5RbQVRC
-lwCvZ+4C7LzsYBZoJVUCnsDCtvpSIVerTGYt5ZB9hMqau5NY2tkF7ZS2JdRnY0AY
-MgVMaeVq2jJNRjcFpqIN9pNpEy/lRXAQQSHCvsV0thuQzsU3TnU3X805DmTc8JVS
-Fexo+z57y8NsIoG5s3cw9plqwDsSbSUF+uhI1xAtl7GKKzfHnlStTAzpezNLMvnS
-UBoyULaNVzALCEgmJoxwVtGHcoYwHk++FuZz20K0zw0ORTvHvDYZgEztD7+uzL0A
-FxCmGgVtwAyjmzHe1D8t74p5bCL3PWKEE+g1iLp05U9jYpJHRZFSyeN7xV16ITzM
-dEXEPTkkA8TrLFivMGAWxXTVz0nSyigBrssv3Xs9gOq8v5H0fP5+rMFenrhqbBdm
-7kfSLzCCpFVuhuZJr/FRtw6IC1VydYIvvhmYjQ1qyaA/vMprUTetergHsNN2lGOs
-lIGdKUuMmww80XJ4VUlfpMCVQro+8vD/rpfzkAmFEQ==
-=YVlU
+iQITBAEBCgB9FiEEg1tOBPb3QhEExHUaPvnvmWYE3kEFAmspTVNfFIAAAAAALgAo
+aXNzdWVyLWZwckBub3RhdGlvbnMub3BlbnBncC5maWZ0aGhvcnNlbWFuLm5ldDgz
+NUI0RTA0RjZGNzQyMTEwNEM0NzUxQTNFRjlFRjk5NjYwNERFNDEACgkQPvnvmWYE
+3kFn6wv+M0ICTuAjoEo6yn8kWwMBHe/SZQj5aJs/FU8GgP3vRMaQ4MhmwSHFptjj
+EI4GMuylonthjk7nBxj7MtiUetfHS8MZGVsOocrOcyZGygbadfLAz0aEgltyCqlG
+CDDil3uZBmAvLb6CNIZ7Y/YwY29cU78lgXXDy/YSgm0AUOMIq1fULCYtmLMT/kHf
+dl452OcgUmqdEMUdFOZv0VZwgw3+eHHCs7l5jQxO01sWpI2GL0rQHzDFRr7X91Lc
+IVTlLSB4P5pxiK2yKzdBOry+HjaOPMV5ESuqW3TNJ9uxGB2kMXbZiz/5CzCKjw7l
+jMk/Df449/BtVoCyxhAqvLjgMfmpzrlnnnsNSbSPaGkDYnerBJD6r2sVyAk12ILs
+Og2Nw+MfQvdz5dOqVLoNKY44fWVT3ZS4dntEL228D7ke3+tOWUjkDX3KkHUxFGDq
++vlFTuJlw8Ggqa9wzzU4dPa14D6jvE6YiaGaEnWBcYEcjmahYvwXOA/mQZoyN6UM
+DRug/GY6
+=G3u0
 -----END PGP SIGNATURE-----
